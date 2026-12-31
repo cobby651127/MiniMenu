@@ -1,0 +1,7 @@
+name: MiniMenu
+version: '0.1'
+main: me.coffee.menu.MiniMenu
+api-version: '1.21.11'
+commands:
+  menu:
+    description: 開啟測試選單
