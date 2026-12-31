@@ -4,4 +4,7 @@ main: me.coffee.menu.MiniMenu
 api-version: '1.21.11'
 commands:
   menu:
-    description: 開啟測試選單
+    description: 開啟寶箱大廳
+permissions:
+  minimenu.reload:
+    default: op

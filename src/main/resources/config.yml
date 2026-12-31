@@ -1,0 +1,21 @@
+# 改完輸入 /menu reload，然後重新開啟選單
+title: "寶箱大廳"
+crates:
+  - name: "金幣抽獎箱"
+    status: "點擊下方開啟"
+    icon: chest_iron        # chest_iron / chest_gold / chest_void
+    reward-info: "獎池：鑽石、金幣、稀有道具"
+    commands:               # 由主控台執行，%player% 會換成玩家名稱
+      - "say %player% 開啟了金幣抽獎箱"
+  - name: "萬象寶箱"
+    status: "可開啟"
+    icon: chest_gold
+    reward-info: "獎池：傳說時裝、家具兌換券"
+    commands:
+      - "say %player% 開啟了萬象寶箱"
+  - name: "虛空寶箱"
+    status: "限定"
+    icon: chest_void
+    reward-info: "獎池：神話碎片"
+    commands:
+      - "say %player% 開啟了虛空寶箱"
